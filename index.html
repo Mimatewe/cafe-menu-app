@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>☕ Café Menu</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>☕ Welcome to Our Café</h1>
+    <p>Table <span id="tableNumber">1</span></p>
+  </header>
+
+  <!-- MENU CATEGORIES -->
+  <nav class="categories">
+    <button class="cat-btn active" data-category="hotDrinks">
+      ☕ Hot Drinks
+    </button>
+    <button class="cat-btn" data-category="coldDrinks">
+      🧊 Cold Drinks
+    </button>
+    <button class="cat-btn" data-category="food">
+      🍽️ Food
+    </button>
+  </nav>
+
+  <!-- MENU ITEMS DISPLAY -->
+  <main>
+    <div id="menuContainer">
+      <!-- Menu items appear here dynamically -->
+    </div>
+  </main>
+
+  <!-- ORDER SUMMARY -->
+  <aside id="orderSummary">
+    <h2>🛒 Your Order</h2>
+    <div id="orderItems">
+      <!-- Order items appear here -->
+    </div>
+    <div class="order-total">
+      <strong>Total: $<span id="totalPrice">0.00</span></strong>
+    </div>
+    <button id="placeOrderBtn">
+      Place Order ✅
+    </button>
+  </aside>
+
+  <script src="js/menu.js"></script>
+  <script src="js/order.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
